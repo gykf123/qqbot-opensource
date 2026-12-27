@@ -1,0 +1,18 @@
+# 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+
+# 密钥与本地配置（切勿提交，部署时在平台后台填）
+.env
+
+# 运行时产物
+*.pid
+*.log
+logs/
+core.*
+
+# 运行时缓存（皮肤按 URL hash 自动下载，不进版本库）
+plugins/mc_assets/skins/*.png
+plugins/emoji_assets/collected/*.img
+_backup/
